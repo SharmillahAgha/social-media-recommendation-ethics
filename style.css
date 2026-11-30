@@ -608,7 +608,9 @@ body {
     font-size: 17px;
     line-height: 1.8;
 }
-/* Make only the explanation paragraphs in User Actions white */
-#user-actions p {
+/* Make User Actions explanation paragraphs white */
+#user-actions p:not(.eyebrow) {
     color: #ffffff !important;
+    font-size: 17px;
+    line-height: 1.8;
 }
