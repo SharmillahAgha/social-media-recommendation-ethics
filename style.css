@@ -503,8 +503,9 @@ body {
 .dark-section .subheading {
   color: #c5a5ff;
 }
-/* Make YouTube technology paragraph white */
-#youtube h3.subheading + p {
+/* Make all YouTube case study text white and easier to read */
+#youtube h3.subheading,
+#youtube p {
   color: #ffffff !important;
   font-size: 17px;
   line-height: 1.8;
