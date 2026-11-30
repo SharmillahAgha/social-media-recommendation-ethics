@@ -597,3 +597,15 @@ body {
 .comparison-table tr:hover {
   background: #f3efff;
 }
+/* Make WHO IS RESPONSIBLE section text white */
+.dark-section h2,
+.dark-section h3.subheading,
+.dark-section > p {
+    color: #ffffff !important;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.dark-section h2 {
+    font-size: 32px;
+}
