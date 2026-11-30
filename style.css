@@ -490,3 +490,99 @@ body {
   }
 
 }
+
+/* CASE STUDY PAGE */
+
+.subheading {
+  font-size: 23px;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  color: #7652bd;
+}
+
+.dark-section .subheading {
+  color: #c5a5ff;
+}
+
+.highlight-panel {
+  background: #eee7ff;
+  border-left: 5px solid #9871ed;
+  padding: 25px;
+  border-radius: 10px;
+  margin: 30px 0;
+  color: #393052;
+}
+
+.dark-section .highlight-panel {
+  background: #30284c;
+  color: #eee9ff;
+}
+
+.highlight-panel h3 {
+  margin-bottom: 10px;
+}
+
+.challenge-list {
+  padding-left: 22px;
+  margin-top: 15px;
+}
+
+.challenge-list li {
+  margin-bottom: 15px;
+}
+
+.dark-section .challenge-list li {
+  color: #e0ddef;
+}
+
+.source-note {
+  margin-top: 30px;
+  padding: 15px;
+  background: #f0edfa;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.dark-section .source-note {
+  background: #30284c;
+  color: white;
+}
+
+.source-note a {
+  color: #7955cb;
+  font-weight: bold;
+}
+
+.dark-section .source-note a {
+  color: #c5a5ff;
+}
+
+.comparison-table {
+  overflow-x: auto;
+  margin-top: 30px;
+}
+
+.comparison-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.comparison-table th {
+  background: #29204e;
+  color: white;
+  text-align: left;
+  padding: 17px;
+}
+
+.comparison-table td {
+  padding: 17px;
+  border-bottom: 1px solid #e8e5f2;
+  color: #55536a;
+}
+
+.comparison-table tr:hover {
+  background: #f3efff;
+}
