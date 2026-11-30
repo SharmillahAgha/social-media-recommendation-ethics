@@ -503,7 +503,16 @@ body {
 .dark-section .subheading {
   color: #c5a5ff;
 }
+/* Make YouTube case study text easier to read */
+.dark-section > p:not(.eyebrow):not(.section-intro) {
+  color: #e0ddef;
+  font-size: 16px;
+  line-height: 1.8;
+}
 
+.dark-section .highlight-panel p {
+  color: #eee9ff;
+}
 .highlight-panel {
   background: #eee7ff;
   border-left: 5px solid #9871ed;
